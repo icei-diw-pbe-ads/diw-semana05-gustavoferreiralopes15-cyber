@@ -12,10 +12,10 @@ Leia o enunciado completo no Canvas.
 
 ## Informações Gerais
 
-- Nome:
-- Matricula:
-- Proposta de projeto escolhida:
-- Breve descrição sobre seu projeto:
+- Nome: Gustavo ferreira lopes
+- Matricula: 900581
+- Proposta de projeto escolhida: Temas e Conteúdos Associados
+- Breve descrição sobre seu projeto: O projeto escolhido é o desenvolvimento de uma homepage para uma loja virtual de venda de peças de computadores, chamada TechZone. Inspirada em sites como Pichau e TerabyteShop, a proposta visa criar um layout moderno, funcional e intuitivo para apresentar categorias de produtos, promoções, e itens em destaque para o público gamer e entusiastas de hardware.
 
 ## Print da Home-Page
 
